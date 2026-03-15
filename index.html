@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Become a Supplier — iRunGas</title>
+  <meta name="description" content="Join the iRunGas supplier network. Register your LPG business and start receiving orders from verified Lagos households." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="onboard-page">
+
+  <!-- Top bar -->
+  <header class="ob-topbar">
+    <a href="index.html" class="ob-logo">
+      <img src="logo.png" alt="iRunGas" class="site-logo-img" />
+    </a>
+    <a href="admin.html" class="ob-admin-link">Admin →</a>
+  </header>
+
+  <div class="ob-shell">
+
+    <!-- Left panel: progress -->
+    <aside class="ob-sidebar" id="sidebar">
+      <div class="obs-inner">
+        <div class="obs-head">
+          <a href="index.html"><img src="logo.png" alt="iRunGas" class="site-logo-img obs-logo" /></a>
+          <p class="obs-sub">Complete 5 steps to join the iRunGas network and start receiving orders.</p>
+        </div>
+
+        <nav class="obs-steps" aria-label="Onboarding steps">
+          <div class="obs-step active" data-step="1" id="sideStep1">
+            <div class="obs-step-indicator">
+              <span class="obs-step-num">1</span>
+              <svg class="obs-step-check" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="obs-step-text">
+              <span class="obs-step-label">Business info</span>
+              <span class="obs-step-hint">Name, contact, location</span>
+            </div>
+          </div>
+
+          <div class="obs-step-connector"></div>
+
+          <div class="obs-step" data-step="2" id="sideStep2">
+            <div class="obs-step-indicator">
+              <span class="obs-step-num">2</span>
+              <svg class="obs-step-check" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="obs-step-text">
+              <span class="obs-step-label">Licence &amp; compliance</span>
+              <span class="obs-step-hint">NMDPRA, DPR details</span>
+            </div>
+          </div>
+
+          <div class="obs-step-connector"></div>
+
+          <div class="obs-step" data-step="3" id="sideStep3">
+            <div class="obs-step-indicator">
+              <span class="obs-step-num">3</span>
+              <svg class="obs-step-check" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="obs-step-text">
+              <span class="obs-step-label">Operations</span>
+              <span class="obs-step-hint">Stock, delivery, capacity</span>
+            </div>
+          </div>
+
+          <div class="obs-step-connector"></div>
+
+          <div class="obs-step" data-step="4" id="sideStep4">
+            <div class="obs-step-indicator">
+              <span class="obs-step-num">4</span>
+              <svg class="obs-step-check" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="obs-step-text">
+              <span class="obs-step-label">Bank details</span>
+              <span class="obs-step-hint">Settlement account</span>
+            </div>
+          </div>
+
+          <div class="obs-step-connector"></div>
+
+          <div class="obs-step" data-step="5" id="sideStep5">
+            <div class="obs-step-indicator">
+              <span class="obs-step-num">5</span>
+              <svg class="obs-step-check" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2.5 7l3 3 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="obs-step-text">
+              <span class="obs-step-label">Review &amp; submit</span>
+              <span class="obs-step-hint">Confirm your details</span>
+            </div>
+          </div>
+        </nav>
+
+        <div class="obs-trust">
+          <div class="obs-trust-item">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1.5L2 4v4c0 3.5 2.5 6.5 6 7.5C11.5 14.5 14 11.5 14 8V4L8 1.5z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M5.5 8l2 2 3-3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Data encrypted &amp; secure</span>
+          </div>
+          <div class="obs-trust-item">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.4"/><path d="M8 5v3.5L10 10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            <span>Review within 48 hours</span>
+          </div>
+          <div class="obs-trust-item">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M8.5 3.5L13 8l-4.5 4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Start earning immediately</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right panel: form -->
+    <main class="ob-main" id="obMain">
+
+      <!-- ── STEP 1: Business Info ── -->
+      <div class="ob-step-panel active" id="panel1">
+        <div class="ob-panel-head">
+          <span class="ob-step-badge">Step 1 of 5</span>
+          <h2>Business information</h2>
+          <p>Tell us about your business and how to reach you.</p>
+        </div>
+
+        <div class="ob-form">
+          <div class="f-row">
+            <div class="f-group">
+              <label for="s1_first_name">First name <span class="req">*</span></label>
+              <input type="text" id="s1_first_name" name="first_name" placeholder="Musa" maxlength="60" required autocomplete="given-name" />
+              <span class="f-err" id="err_first_name"></span>
+            </div>
+            <div class="f-group">
+              <label for="s1_last_name">Last name <span class="req">*</span></label>
+              <input type="text" id="s1_last_name" name="last_name" placeholder="Suleiman" maxlength="60" required autocomplete="family-name" />
+              <span class="f-err" id="err_last_name"></span>
+            </div>
+          </div>
+
+          <div class="f-group">
+            <label for="s1_business_name">Business name <span class="req">*</span></label>
+            <input type="text" id="s1_business_name" name="business_name" placeholder="Musa Gas Supplies Ltd" maxlength="120" required />
+            <span class="f-err" id="err_business_name"></span>
+          </div>
+
+          <div class="f-row">
+            <div class="f-group">
+              <label for="s1_email">Email address <span class="req">*</span></label>
+              <input type="email" id="s1_email" name="email" placeholder="musa@gasng.com" maxlength="254" required autocomplete="email" />
+              <span class="f-err" id="err_email"></span>
+            </div>
+            <div class="f-group">
+              <label for="s1_phone">Phone number <span class="req">*</span></label>
+              <input type="tel" id="s1_phone" name="phone" placeholder="0801 234 5678" maxlength="20" required autocomplete="tel" />
+              <span class="f-err" id="err_phone"></span>
+            </div>
+          </div>
+
+          <div class="f-row">
+            <div class="f-group">
+              <label for="s1_lga">Operating LGA <span class="req">*</span></label>
+              <div class="sel-wrap">
+                <select id="s1_lga" name="lga" required>
+                  <option value="" disabled selected>Select LGA</option>
+                  <option value="Surulere">Surulere</option>
+                  <option value="Oshodi-Isolo">Oshodi-Isolo</option>
+                  <option value="Kosofe">Kosofe</option>
+                  <option value="Agege">Agege</option>
+                  <option value="Mushin">Mushin</option>
+                  <option value="Ikeja">Ikeja</option>
+                  <option value="Lagos Island">Lagos Island</option>
+                  <option value="Eti-Osa">Eti-Osa (VI / Lekki)</option>
+                  <option value="Alimosho">Alimosho</option>
+                  <option value="Ikorodu">Ikorodu</option>
+                  <option value="Other">Other Lagos LGA</option>
+                </select>
+                <span class="sel-arrow">▾</span>
+              </div>
+              <span class="f-err" id="err_lga"></span>
+            </div>
+            <div class="f-group">
+              <label for="s1_address">Business address <span class="req">*</span></label>
+              <input type="text" id="s1_address" name="address" placeholder="12 Adeniran Ogunsanya St" maxlength="200" required />
+              <span class="f-err" id="err_address"></span>
+            </div>
+          </div>
+
+          <div class="f-group">
+            <label for="s1_years">Years in LPG business <span class="req">*</span></label>
+            <div class="sel-wrap">
+              <select id="s1_years" name="years_in_business" required>
+                <option value="" disabled selected>Select range</option>
+                <option value="<1">Less than 1 year</option>
+                <option value="1-3">1 – 3 years</option>
+                <option value="3-5">3 – 5 years</option>
+                <option value="5-10">5 – 10 years</option>
+                <option value="10+">10+ years</option>
+              </select>
+              <span class="sel-arrow">▾</span>
+            </div>
+            <span class="f-err" id="err_years_in_business"></span>
+          </div>
+        </div>
+
+        <div class="ob-actions">
+          <div></div>
+          <button class="btn-next" onclick="wizard.next()">
+            Continue <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M8.5 3.5L13 8l-4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- ── STEP 2: Licence & Compliance ── -->
+      <div class="ob-step-panel" id="panel2">
+        <div class="ob-panel-head">
+          <span class="ob-step-badge">Step 2 of 5</span>
+          <h2>Licence &amp; compliance</h2>
+          <p>We verify every supplier. Please provide your regulatory details accurately.</p>
+        </div>
+
+        <div class="ob-form">
+          <div class="f-row">
+            <div class="f-group">
+              <label for="s2_nmdpra">NMDPRA licence number <span class="req">*</span></label>
+              <input type="text" id="s2_nmdpra" name="nmdpra_number" placeholder="NMD-XXXX-XXXX" maxlength="40" required />
+              <span class="f-hint">Nigerian Midstream &amp; Downstream Petroleum Regulatory Authority</span>
+              <span class="f-err" id="err_nmdpra_number"></span>
+            </div>
+            <div class="f-group">
+              <label for="s2_dpr">DPR / NUPRC licence number</label>
+              <input type="text" id="s2_dpr" name="dpr_number" placeholder="DPR-XXXX" maxlength="40" />
+              <span class="f-hint">Optional but speeds up verification</span>
+            </div>
+          </div>
+
+          <div class="f-row">
+            <div class="f-group">
+              <label for="s2_cac">CAC registration number <span class="req">*</span></label>
+              <input type="text" id="s2_cac" name="cac_number" placeholder="RC 123456" maxlength="30" required />
+              <span class="f-hint">Corporate Affairs Commission</span>
+              <span class="f-err" id="err_cac_number"></span>
+            </div>
+            <div class="f-group">
+              <label for="s2_tin">Tax identification number (TIN)</label>
+              <input type="text" id="s2_tin" name="tin_number" placeholder="0123456-0001" maxlength="30" />
+              <span class="f-hint">Optional</span>
+            </div>
+          </div>
+
+          <div class="f-group">
+            <label for="s2_safety">Safety compliance certifications</label>
+            <div class="checkbox-grid">
+              <label class="checkbox-item">
+                <input type="checkbox" name="cert_fire_safety" id="cert_fire" value="true" />
+                <span class="checkbox-box"></span>
+                <span>Fire safety certificate</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="cert_env" id="cert_env" value="true" />
+                <span class="checkbox-box"></span>
+                <span>Environmental compliance</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="cert_weighing" id="cert_weigh" value="true" />
+                <span class="checkbox-box"></span>
+                <span>Approved weighing equipment</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="cert_trained_staff" id="cert_staff" value="true" />
+                <span class="checkbox-box"></span>
+                <span>Trained LPG handling staff</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="f-group">
+            <label for="s2_licences_expiry">NMDPRA licence expiry date <span class="req">*</span></label>
+            <input type="date" id="s2_licences_expiry" name="nmdpra_expiry" required />
+            <span class="f-err" id="err_nmdpra_expiry"></span>
+          </div>
+        </div>
+
+        <!-- ── IMAGE AUTHENTICATION ── -->
+        <div class="img-auth-section">
+          <div class="img-auth-header">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="1.5" y="3" width="15" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><circle cx="6.5" cy="8" r="2" stroke="currentColor" stroke-width="1.5"/><path d="M1.5 13l3.5-3 3 3 3-4 5 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Document Verification Photos
+          </div>
+          <p class="img-auth-desc">Upload clear photos or scans to speed up verification. Max 5 MB per file. JPEG, PNG or PDF accepted.</p>
+
+          <div class="img-upload-grid">
+            <!-- Owner selfie -->
+            <div class="img-upload-card" id="upload_portrait_card">
+              <input type="file" id="upload_portrait" name="photo_portrait" accept="image/jpeg,image/png,image/webp" class="img-upload-input" />
+              <label for="upload_portrait" class="img-upload-label">
+                <div class="img-upload-preview" id="preview_portrait">
+                  <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="5" stroke="currentColor" stroke-width="1.8"/><path d="M5 27c0-6.075 4.925-11 11-11s11 4.925 11 11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                  <span>Owner / Director Photo</span>
+                  <span class="img-upload-sub">Clear selfie or passport photo</span>
+                </div>
+                <div class="img-upload-overlay">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  Choose Photo
+                </div>
+              </label>
+              <span class="f-err" id="err_photo_portrait"></span>
+            </div>
+
+            <!-- NMDPRA licence scan -->
+            <div class="img-upload-card" id="upload_nmdpra_card">
+              <input type="file" id="upload_nmdpra" name="photo_nmdpra" accept="image/jpeg,image/png,image/webp,application/pdf" class="img-upload-input" />
+              <label for="upload_nmdpra" class="img-upload-label">
+                <div class="img-upload-preview" id="preview_nmdpra">
+                  <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M8 4h10l6 6v18H8V4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M18 4v6h6" stroke="currentColor" stroke-width="1.8"/><path d="M12 16h8M12 20h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                  <span>NMDPRA Licence</span>
+                  <span class="img-upload-sub">Photo or scanned copy</span>
+                </div>
+                <div class="img-upload-overlay">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  Choose File
+                </div>
+              </label>
+              <span class="f-err" id="err_photo_nmdpra"></span>
+            </div>
+
+            <!-- CAC certificate scan -->
+            <div class="img-upload-card" id="upload_cac_card">
+              <input type="file" id="upload_cac" name="photo_cac" accept="image/jpeg,image/png,image/webp,application/pdf" class="img-upload-input" />
+              <label for="upload_cac" class="img-upload-label">
+                <div class="img-upload-preview" id="preview_cac">
+                  <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="24" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M10 16l4 4 8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <span>CAC Certificate</span>
+                  <span class="img-upload-sub">Business registration scan</span>
+                </div>
+                <div class="img-upload-overlay">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 4v12M4 10h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                  Choose File
+                </div>
+              </label>
+              <span class="f-err" id="err_photo_cac"></span>
+            </div>
+          </div>
+        </div><!-- /img-auth-section -->
+
+        <div class="ob-actions">
+          <button class="btn-back" onclick="wizard.back()">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13 8H3M7.5 3.5L3 8l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Back
+          </button>
+          <button class="btn-next" onclick="wizard.next()">
+            Continue <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M8.5 3.5L13 8l-4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- ── STEP 3: Operations ── -->
+      <div class="ob-step-panel" id="panel3">
+        <div class="ob-panel-head">
+          <span class="ob-step-badge">Step 3 of 5</span>
+          <h2>Operations</h2>
+          <p>Help us understand your capacity and how you work.</p>
+        </div>
+
+        <div class="ob-form">
+          <div class="f-row">
+            <div class="f-group">
+              <label for="s3_monthly_vol">Monthly refill volume <span class="req">*</span></label>
+              <div class="sel-wrap">
+                <select id="s3_monthly_vol" name="monthly_volume" required>
+                  <option value="" disabled selected>Select range</option>
+                  <option value="<50">Less than 50 cylinders</option>
+                  <option value="50-200">50 – 200 cylinders</option>
+                  <option value="200-500">200 – 500 cylinders</option>
+                  <option value="500-1000">500 – 1,000 cylinders</option>
+                  <option value="1000+">1,000+ cylinders</option>
+                </select>
+                <span class="sel-arrow">▾</span>
+              </div>
+              <span class="f-err" id="err_monthly_volume"></span>
+            </div>
+            <div class="f-group">
+              <label for="s3_delivery_radius">Delivery radius (km) <span class="req">*</span></label>
+              <div class="sel-wrap">
+                <select id="s3_delivery_radius" name="delivery_radius_km" required>
+                  <option value="" disabled selected>Select range</option>
+                  <option value="1-2">1 – 2 km</option>
+                  <option value="2-5">2 – 5 km</option>
+                  <option value="5-10">5 – 10 km</option>
+                  <option value="10+">10+ km</option>
+                </select>
+                <span class="sel-arrow">▾</span>
+              </div>
+              <span class="f-err" id="err_delivery_radius_km"></span>
+            </div>
+          </div>
+
+          <div class="f-group">
+            <label>Cylinder sizes you stock <span class="req">*</span></label>
+            <div class="checkbox-grid">
+              <label class="checkbox-item">
+                <input type="checkbox" name="stock_3kg" value="true" />
+                <span class="checkbox-box"></span>
+                <span>3 kg</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="stock_5kg" value="true" />
+                <span class="checkbox-box"></span>
+                <span>5 kg</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="stock_12_5kg" value="true" />
+                <span class="checkbox-box"></span>
+                <span>12.5 kg</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="stock_25kg" value="true" />
+                <span class="checkbox-box"></span>
+                <span>25 kg</span>
+              </label>
+              <label class="checkbox-item">
+                <input type="checkbox" name="stock_50kg" value="true" />
+                <span class="checkbox-box"></span>
+                <span>50 kg</span>
+              </label>
+            </div>
+            <span class="f-err" id="err_cylinder_sizes"></span>
+          </div>
+
+          <div class="f-row">
+            <div class="f-group">
+              <label for="s3_delivery_vehicles">Number of delivery vehicles <span class="req">*</span></label>
+              <div class="sel-wrap">
+                <select id="s3_delivery_vehicles" name="delivery_vehicles" required>
+                  <option value="" disabled selected>Select</option>
+                  <option value="0">0 (using okadas / keke)</option>
+                  <option value="1">1</option>
+                  <option value="2-3">2 – 3</option>
+                  <option value="4-10">4 – 10</option>
+                  <option value="10+">10+</option>
+                </select>
+                <span class="sel-arrow">▾</span>
+              </div>
+              <span class="f-err" id="err_delivery_vehicles"></span>
+            </div>
+            <div class="f-group">
+              <label for="s3_daily_capacity">Max deliveries per day <span class="req">*</span></label>
+              <div class="sel-wrap">
+                <select id="s3_daily_capacity" name="daily_order_capacity" required>
+                  <option value="" disabled selected>Select</option>
+                  <option value="1-5">1 – 5</option>
+                  <option value="5-15">5 – 15</option>
+                  <option value="15-30">15 – 30</option>
+                  <option value="30-50">30 – 50</option>
+                  <option value="50+">50+</option>
+                </select>
+                <span class="sel-arrow">▾</span>
+              </div>
+              <span class="f-err" id="err_daily_order_capacity"></span>
+            </div>
+          </div>
+
+          <div class="f-row">
+            <div class="f-group">
+              <label for="s3_open_time">Operating hours — open</label>
+              <input type="time" id="s3_open_time" name="opens_at" value="07:00" />
+            </div>
+            <div class="f-group">
+              <label for="s3_close_time">Operating hours — close</label>
+              <input type="time" id="s3_close_time" name="closes_at" value="19:00" />
+            </div>
+          </div>
+
+          <div class="f-group">
+            <label>Operating days</label>
+            <div class="checkbox-grid checkbox-grid--7">
+              <label class="checkbox-item"><input type="checkbox" name="day_mon" value="true" checked /><span class="checkbox-box"></span><span>Mon</span></label>
+              <label class="checkbox-item"><input type="checkbox" name="day_tue" value="true" checked /><span class="checkbox-box"></span><span>Tue</span></label>
+              <label class="checkbox-item"><input type="checkbox" name="day_wed" value="true" checked /><span class="checkbox-box"></span><span>Wed</span></label>
+              <label class="checkbox-item"><input type="checkbox" name="day_thu" value="true" checked /><span class="checkbox-box"></span><span>Thu</span></label>
+              <label class="checkbox-item"><input type="checkbox" name="day_fri" value="true" checked /><span class="checkbox-box"></span><span>Fri</span></label>
+              <label class="checkbox-item"><input type="checkbox" name="day_sat" value="true" checked /><span class="checkbox-box"></span><span>Sat</span></label>
+              <label class="checkbox-item"><input type="checkbox" name="day_sun" value="true" /><span class="checkbox-box"></span><span>Sun</span></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="ob-actions">
+          <button class="btn-back" onclick="wizard.back()">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13 8H3M7.5 3.5L3 8l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Back
+          </button>
+          <button class="btn-next" onclick="wizard.next()">
+            Continue <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M8.5 3.5L13 8l-4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- ── STEP 4: Bank Details ── -->
+      <div class="ob-step-panel" id="panel4">
+        <div class="ob-panel-head">
+          <span class="ob-step-badge">Step 4 of 5</span>
+          <h2>Bank &amp; settlement details</h2>
+          <p>iRunGas settles earnings within 48 hours. We need a valid Nigerian bank account.</p>
+        </div>
+
+        <div class="ob-form">
+          <div class="f-group">
+            <label for="s4_bank_name">Bank name <span class="req">*</span></label>
+            <div class="sel-wrap">
+              <select id="s4_bank_name" name="bank_name" required>
+                <option value="" disabled selected>Select your bank</option>
+                <option value="Access Bank">Access Bank</option>
+                <option value="First Bank">First Bank of Nigeria</option>
+                <option value="GTBank">Guaranty Trust Bank (GTB)</option>
+                <option value="UBA">United Bank for Africa (UBA)</option>
+                <option value="Zenith Bank">Zenith Bank</option>
+                <option value="Union Bank">Union Bank</option>
+                <option value="Stanbic IBTC">Stanbic IBTC Bank</option>
+                <option value="Ecobank">Ecobank Nigeria</option>
+                <option value="FCMB">First City Monument Bank (FCMB)</option>
+                <option value="Fidelity Bank">Fidelity Bank</option>
+                <option value="Sterling Bank">Sterling Bank</option>
+                <option value="Wema Bank">Wema Bank</option>
+                <option value="Polaris Bank">Polaris Bank</option>
+                <option value="Keystone Bank">Keystone Bank</option>
+                <option value="Heritage Bank">Heritage Bank</option>
+                <option value="Kuda">Kuda Bank</option>
+                <option value="Moniepoint">Moniepoint MFB</option>
+                <option value="PalmPay">PalmPay</option>
+                <option value="Opay">OPay</option>
+                <option value="Other">Other</option>
+              </select>
+              <span class="sel-arrow">▾</span>
+            </div>
+            <span class="f-err" id="err_bank_name"></span>
+          </div>
+
+          <div class="f-row">
+            <div class="f-group">
+              <label for="s4_account_name">Account name <span class="req">*</span></label>
+              <input type="text" id="s4_account_name" name="bank_account_name" placeholder="MUSA SULEIMAN GAS SUPPLIES" maxlength="120" required />
+              <span class="f-hint">Must match your bank records exactly</span>
+              <span class="f-err" id="err_bank_account_name"></span>
+            </div>
+            <div class="f-group">
+              <label for="s4_account_number">Account number <span class="req">*</span></label>
+              <input type="text" id="s4_account_number" name="bank_account_number" placeholder="0123456789" maxlength="10" pattern="[0-9]{10}" required inputmode="numeric" />
+              <span class="f-hint">10-digit NUBAN</span>
+              <span class="f-err" id="err_bank_account_number"></span>
+            </div>
+          </div>
+
+          <div class="f-group">
+            <label for="s4_bvn_last4">Last 4 digits of BVN <span class="req">*</span></label>
+            <input type="text" id="s4_bvn_last4" name="bvn_last4" placeholder="XXXX" maxlength="4" pattern="[0-9]{4}" required inputmode="numeric" />
+            <span class="f-hint">We only store the last 4 digits for identity confirmation. Your full BVN is never saved.</span>
+            <span class="f-err" id="err_bvn_last4"></span>
+          </div>
+
+          <div class="info-box">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="9" cy="9" r="7.5" stroke="currentColor" stroke-width="1.4"/><path d="M9 8v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="9" cy="6" r=".9" fill="currentColor"/></svg>
+            <div>
+              <strong>Settlement schedule</strong>
+              <p>Earnings are settled to this account within 48 hours of delivery confirmation. A 2% platform service fee applies per completed order.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ob-actions">
+          <button class="btn-back" onclick="wizard.back()">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13 8H3M7.5 3.5L3 8l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Back
+          </button>
+          <button class="btn-next" onclick="wizard.next()">
+            Continue <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M8.5 3.5L13 8l-4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- ── STEP 5: Review & Submit ── -->
+      <div class="ob-step-panel" id="panel5">
+        <div class="ob-panel-head">
+          <span class="ob-step-badge">Step 5 of 5</span>
+          <h2>Review &amp; submit</h2>
+          <p>Please review your details carefully before submitting your application.</p>
+        </div>
+
+        <div class="review-sections" id="reviewContent">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="f-group" style="margin-top:28px">
+          <label class="checkbox-item checkbox-item--large">
+            <input type="checkbox" id="agreed_terms" name="agreed_terms" />
+            <span class="checkbox-box"></span>
+            <span>I confirm that all information provided is accurate and I agree to the <a href="#" class="link">iRunGas Supplier Terms of Service</a> and <a href="#" class="link">Privacy Policy</a>.</span>
+          </label>
+          <span class="f-err" id="err_agreed_terms"></span>
+        </div>
+
+        <div class="ob-actions" style="margin-top:24px">
+          <button class="btn-back" onclick="wizard.back()">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M13 8H3M7.5 3.5L3 8l4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Back
+          </button>
+          <button class="btn-submit" id="submitBtn" onclick="wizard.submit()">
+            <span class="btn-submit-label">Submit Application</span>
+            <svg class="btn-arr" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M8.5 3.5L13 8l-4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg class="btn-spin" width="18" height="18" viewBox="0 0 18 18" fill="none" style="display:none"><circle cx="9" cy="9" r="6.5" stroke="currentColor" stroke-width="2.2" stroke-dasharray="22 14" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <!-- Global error -->
+        <div class="global-err" id="globalErr" style="display:none"></div>
+      </div>
+
+      <!-- ── SUCCESS STATE ── -->
+      <div class="ob-step-panel" id="panelSuccess">
+        <div class="success-state">
+          <div class="success-ring">
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+              <circle cx="32" cy="32" r="30" stroke="#1D7A55" stroke-width="2.5"/>
+              <path class="check-draw" d="M20 32l8 9 16-16" stroke="#1D7A55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h2>Application received!</h2>
+          <p>Thank you for applying to join the iRunGas supplier network. Our team will review your application and get back to you within <strong>48 hours</strong> at the email address you provided.</p>
+          <div class="success-ref">
+            Application ID: <strong id="applicationId">—</strong>
+          </div>
+          <div class="success-next">
+            <h4>What happens next</h4>
+            <ol>
+              <li>Our team reviews your licence and compliance documents</li>
+              <li>We may call to verify your business details</li>
+              <li>On approval you receive a welcome kit and app access</li>
+              <li>You start receiving orders immediately after activation</li>
+            </ol>
+          </div>
+          <a href="index.html" class="btn-next" style="text-decoration:none">Back to iRunGas →</a>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="supabase.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
